@@ -1,0 +1,134 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Mens Casual Shirt",
+      "price": 1000,
+      "description": "Make you feel very comfortable",
+      "category": "men's clothing",
+      "image": "/images/shirt.jpg",
+      "status": false,
+      "rating": {
+        "rate": 3.9,
+        "count": 500
+      }
+    },
+    {
+      "id": 2,
+      "title": "Mens T-Shirt",
+      "price": 500,
+      "description": "round neck tshirt",
+      "category": "men's clothing",
+      "image": "/images/tshirt.jpg",
+      "status": false,
+      "rating": {
+        "rate": 4.1,
+        "count": 250
+      }
+    },
+    {
+      "id": 3,
+      "title": "Mens Jacket",
+      "price": 1500,
+      "description": "jacket for winter and summer",
+      "category": "men's clothing",
+      "image": "/images/Jacket.jpg",
+      "status": false,
+      "rating": {
+        "rate": 4.7,
+        "count": 300
+      }
+    },
+    {
+      "id": 4,
+      "title": "Mens Formal Shirt",
+      "price": 900,
+      "description": "Office wear formal shirt",
+      "category": "men's clothing",
+      "image": "/images/formal shirt.jpg",
+      "status": false,
+      "rating": {
+        "rate": 2.1,
+        "count": 700
+      }
+    },
+    {
+      "id": 5,
+      "title": "Mens Black Shirt",
+      "price": 800,
+      "description": "royal black colour shirt",
+      "category": "men's clothing",
+      "image": "/images/black.jpg",
+      "status": false,
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": 6,
+      "title": "Mens Checked Shirt",
+      "price": 750,
+      "description": "square, rectangle mens shirt",
+      "category": "men's clothing",
+      "image": "/images/checked.jpg",
+      "status": false,
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": 7,
+      "title": "Mens Jeans",
+      "price": 1500,
+      "description": "comfortable jeans for men",
+      "category": "men's clothing",
+      "image": "/images/jeans.jpg",
+      "status": false,
+      "rating": {
+        "rate": 3,
+        "count": 400
+      }
+    },
+    {
+      "id": 8,
+      "title": "Mens Hoodie",
+      "price": 700,
+      "description": "hoodie for stylish look",
+      "category": "men's clothing",
+      "image": "/images/hoodie.jpg",
+      "status": false,
+      "rating": {
+        "rate": 1.9,
+        "count": 100
+      }
+    },
+    {
+      "id": 9,
+      "title": "Mens Sleeveless",
+      "price": 450,
+      "description": "Sleeveless for summer wear",
+      "category": "men's clothing",
+      "image": "/images/sleeveless.jpg",
+      "status": false,
+      "rating": {
+        "rate": 3.3,
+        "count": 550
+      }
+    },
+    {
+      "id": 10,
+      "title": "Mens Toned Jeans",
+      "price": 2000,
+      "description": "Toned jeans for men",
+      "category": "men's clothing",
+      "image": "/images/toned.jpg",
+      "status": true,
+      "rating": {
+        "rate": 2.9,
+        "count": 470
+      }
+    }
+  ]
+}
